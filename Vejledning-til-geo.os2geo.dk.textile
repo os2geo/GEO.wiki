@@ -288,6 +288,24 @@ Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematis
 60.	Der er nu tre felter style, pointToLayer og onEachFeature.
 61.	I style og pointToLayer står der default, men det skal erstattes med det nye navn. Det sker desværre ikke automatisk.
 
+Hvis ikke alle typer i et felt skal kategoriseres, skal der indsættes følgende kode under pointToLayer i stedet default teksten:
+
+>function (feature, latlng) {
+>  if(feature.properties.Status && theme.hasOwnProperty(feature.properties.Status)){
+>    var t = theme[feature.properties.Status];
+>    switch (t.pointType) {
+>        case 'marker':
+            return L.marker(latlng);
+        case 'circle': //radius i meter
+            return L.circle(latlng, t.style.radius, t.style);
+        case 'circleMarker': //radius i pixel
+            return L.circleMarker(latlng, t.style);
+    }
+} else {
+  return L.marker(latlng);
+}
+}
+
 ### Widgets
 * Tilføj de ønskede widgets
 * Adressesøgning: begræns evt. adressesøgningen til kun at dække kommunen ved i options at skrive kommunekode=[kommunekode med foranstillet 0]
