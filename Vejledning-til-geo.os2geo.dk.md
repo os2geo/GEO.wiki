@@ -1,4 +1,4 @@
-08-04-2015 version 4
+13-05-2015 version 5
 
 Link til videoer: [https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists](https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists)
 
@@ -295,16 +295,16 @@ Hvis ikke alle typer i et felt skal kategoriseres, skal der indsættes følgende
 >    var t = theme[feature.properties.Status];
 >    switch (t.pointType) {
 >        case 'marker':
-            return L.marker(latlng);
-        case 'circle': //radius i meter
-            return L.circle(latlng, t.style.radius, t.style);
-        case 'circleMarker': //radius i pixel
-            return L.circleMarker(latlng, t.style);
-    }
-} else {
-  return L.marker(latlng);
-}
-}
+>            return L.marker(latlng);
+>        case 'circle': //radius i meter
+>            return L.circle(latlng, t.style.radius, t.style);
+>        case 'circleMarker': //radius i pixel
+>            return L.circleMarker(latlng, t.style);
+>    }
+>} else {
+>  return L.marker(latlng);
+>}
+>}
 
 ### Widgets
 * Tilføj de ønskede widgets
@@ -352,3 +352,7 @@ Widgeten Mine indberetninger - stat ved opstart og mulighed for kvittering i app
 
 Version 4:
 Opdateret afsnittet vedr. overlays
+
+Version 5:
+
+Tilføjet pointToLayer kode under tematisering
