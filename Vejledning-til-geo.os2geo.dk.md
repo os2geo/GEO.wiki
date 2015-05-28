@@ -344,9 +344,9 @@ rfs:// så linket kommer til at se sådan ud:
 Hvis man i app’en vil lave links i popup (onEachFeature): <br>
 <a onclick='window.open(\""+feature.properties.Link+"\", \"_system\")' style='cursor:pointer'>Link</a>
 Hvis man vil have vist thumbnailbillede i popup'en med link til større billede på ny fane:
-    function (feature, layer) {
-    layer.bindPopup("<a target='_blank' href='/couchdb/db-0500cb7b8ad0605b164513ff8f404429/"+feature._id+"/billede1' ><img src='/couchdb/db-0500cb7b8ad0605b164513ff8f404429/"+feature._id+"/tn_billede1'></a><table><tr><td style='padding-right:5px'><strong>Status:</strong></td><td>" + feature.properties.Status + "</td></tr></table>");
-}
+    `function (feature, layer) {`
+    `layer.bindPopup("<a target='_blank' href='/couchdb/[db-ID]/"+feature._id+"/billede1' ><img src='/couchdb/[db-  ID]/"+feature._id+"/tn_billede1'></a>");`
+`}`
 
 Version 2:
 Tilføjet link til pakker og link til videoer
