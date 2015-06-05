@@ -345,6 +345,15 @@ For at få linket over på enheden, sendes en linket i en mail til en konto som 
 På IOS:
 Kopier linket fra mailen, og indsæt det som en note i appen "Noter". Linket bliver så automatisk til et aktivt link, som vil åbne RFS-appen  med den rigtige indberetning, hvis den er installeret.
 
+På Android:
+Kopier linket fra mailen.
+Indsæt linket i "Chrome" browseren og tryk søg, Chrome kan selvfølgelig ikke finde noget. 
+Når søgningen er lavet, skal den gemmes som bogmærke. 
+I gem bogmærke skrives den tekst man vil se under ikonet. Og i link indsættes det link man kopierede fra mailen. Der gemmes. 
+I Android launcheren (skrivebordet om man vil.) laves langt tryk på et tomt sted, og der vælges tilføj widget. I tilføj widget menuen vælges "chrome bogmærke". Der vælges det bogmærke man lige har oprettet.
+
+Så ender men med at have et bogmærke ikon som kan starte den valgte indberetning.
+
 # onEachFeature
 Hvis man i app’en vil lave links i popup (onEachFeature): <br>
 <a onclick='window.open(\""+feature.properties.Link+"\", \"_system\")' style='cursor:pointer'>Link</a>
