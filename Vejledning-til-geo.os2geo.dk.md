@@ -340,6 +340,11 @@ Med
 rfs:// så linket kommer til at se sådan ud:
 `rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
 
+For at få linket over på enheden, sendes en linket i en mail til en konto som kan modtages på enheden.
+
+På IOS:
+Kopier linket fra mailen, og indsæt det som en note i appen "Noter". Linket bliver så automatisk til et aktivt link, som vil åbne RFS-appen  med den rigtige indberetning, hvis den er installeret.
+
 # onEachFeature
 Hvis man i app’en vil lave links i popup (onEachFeature): <br>
 <a onclick='window.open(\""+feature.properties.Link+"\", \"_system\")' style='cursor:pointer'>Link</a>
