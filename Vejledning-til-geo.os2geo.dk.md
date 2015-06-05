@@ -113,7 +113,7 @@ Schema’et kopieres ved at klikke på tekst og kopiere hele teksten. Denne teks
 
 ## Emailtemplate
 
-Email templates bør først sættes op efter der er lavet en brugerflade, da der genereres nogle id numre, som skal anvendes i emailen.
+Email templates bør først sættes op efter der er lavet en brugerflade, da der genereres nogle id numre, som skal anvendes i emailen. [Eksempler på html og css til E-mail templates](https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk/EmailTemplate)
 
 56.	Klik på emailtemplate og opret en email-kvittering
 57.	Navnet på kvitteringen kommer til at stå i emailens emne-felt.
