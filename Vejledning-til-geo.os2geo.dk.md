@@ -332,7 +332,7 @@ Ved at klikke på denne knap vises opsætningen som minimap i en browser.
 ## Online app
 Ved at klikke på denne knap vises opsætningen i en browser, men som den kommer til at se ud online i løsningen. Direkte link til en online løsning er (kan hentes fra browserens url felt):
 `http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
-### Offline app
+## Offline app
 Ved at klikke på denne knap vises opsætningen, som den kommer til at se ud offline i løsningen.
 Tag det direkte link til onlineløsningen og erstat
 `http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/ `
@@ -342,10 +342,10 @@ rfs:// så linket kommer til at se sådan ud:
 
 For at få linket over på enheden, sendes en linket i en mail til en konto som kan modtages på enheden.
 
-## På IOS:
+### På IOS:
 Kopier linket fra mailen, og indsæt det som en note i appen "Noter". Linket bliver så automatisk til et aktivt link, som vil åbne RFS-appen  med den rigtige indberetning, hvis den er installeret.
 
-## På Android:
+### På Android:
 * Kopier linket fra mailen.
 * Indsæt linket i "Chrome" browseren og tryk søg, Chrome kan selvfølgelig ikke finde noget. 
 * Når søgningen er lavet, skal den gemmes som bogmærke. 
