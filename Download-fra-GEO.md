@@ -14,20 +14,31 @@ Husk at @ i mailadressen skal erstattes med %40 (hvis i en bat fil, så skal der
 ### Eksempel på bat-fil til indlæsning i MSSQL server vha. ogr2ogr
 Tilret følgende, indsæt i en simpel tekst fil og gem den med efternavnet .bat
 
-    REM @echo off
-    REM Grundindstillinger
-    rem Root OSGEO4W home dir to the same directory this script exists in
-    set OSGEO4W_ROOT=C:\OSGeo4w
+```CMD
+REM @echo off
+REM Grundindstillinger
+REM Root OSGEO4W home dir to the same directory this script exists in
 
-    echo. & echo OSGEO4W home is %OSGEO4W_ROOT% & echo.
+REM Kan variere. Hvis man har 64-bit er standard-mappen anderledes. 
+REM set OSGEO4W_ROOT=C:\OSGeo4w64 
+set OSGEO4W_ROOT=C:\OSGeo4w
 
-    set PATH=%OSGEO4W_ROOT%\bin;%PATH%
-    for %%f in ("%OSGEO4W_ROOT%\etc\ini\*.bat") do call "%%f"
+echo. & echo OSGEO4W home is %OSGEO4W_ROOT% & echo.
 
+set PATH=%OSGEO4W_ROOT%\bin;%PATH%
+for %%f in ("%OSGEO4W_ROOT%\etc\ini\*.bat") do call "%%f"
 
-    REM Databaseforbindelse
-    SET db_connection=MSSQL:server=minservernavn;database=mindatabasenavn;trusted_connection=yes
+REM Databaseforbindelse
+SET db_connection=MSSQL:server=minservernavn;database=mindatabasenavn;trusted_connection=yes
 
-    REM ogr
-    ogr2ogr -overwrite -lco "OVERWRITE=YES" -f MSSQLSpatial "%db_connection%" "http://xxxxx%%40xxxxxxxx.dk:mitpassword@geo.os2geo.dk/api/export/[database ID]" OGRGeoJSON -t_srs "EPSG:25832" -nln point_test_os2geo
+REM Login-oplysninger (%%40 betyder @)
+SET brugernavn=min%%40emailadresse.dk
+SET password=mithemmeligepassword
 
+REM Lagoplysninger (database id er uden 'db-'-præfixet)
+SET db_id=[database ID]
+SET tabelnavn=[Navn på tabellen]
+
+REM ogr
+ogr2ogr -overwrite -lco "OVERWRITE=YES" -f MSSQLSpatial "%db_connection%" "http://%brugernavn%:%password%@geo.os2geo.dk/api/export/db-%db_id%" OGRGeoJSON -t_srs "EPSG:25832" -nln %tabelnavn%
+```
