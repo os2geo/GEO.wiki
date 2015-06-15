@@ -6,7 +6,28 @@ Du kan hente eller vise data fra GEO.os2geo.dk som GeoJSON fra QGIS
 1. Tryk på den knap der hedder GeoJSON, dermed åbnes en ny fane i browseren
 1. Kopier URL strengen - den ser fx sådan ud: http://geo.os2geo.dk/api/export/db-9e9b674ee499b4ff06bfe3cbef2df726
 1. Tilføj login og password, så den kommer til at se ud som følger: http://rune%40addin.dk:1234@geo.os2geo.dk/api/export/db-9e9b674ee499b4ff06bfe3cbef2df726
-Husk at @ i mailadressen skal erstattes med %40
+Husk at @ i mailadressen skal erstattes med %40 (hvis i en bat fil, så skal der evt. anvender %%40)
 
 ### Indlæs i QGIS
 * Ovenstående link indsættes i QGIS under Add vector layer -> Protocol
+
+### Eksempel på bat-fil til indlæsning i MSSQL server vha. ogr2ogr
+Tilret følgende, indsæt i en simpel tekst fil og gem den med efternavnet .bat
+
+REM @echo off
+REM Grundindstillinger
+rem Root OSGEO4W home dir to the same directory this script exists in
+set OSGEO4W_ROOT=C:\OSGeo4w
+
+echo. & echo OSGEO4W home is %OSGEO4W_ROOT% & echo.
+
+set PATH=%OSGEO4W_ROOT%\bin;%PATH%
+for %%f in ("%OSGEO4W_ROOT%\etc\ini\*.bat") do call "%%f"
+
+
+REM Databaseforbindelse
+SET db_connection=MSSQL:server=minservernavn;database=mindatabasenavn;trusted_connection=yes
+
+REM ogr
+ogr2ogr -overwrite -lco "OVERWRITE=YES" -f MSSQLSpatial "%db_connection%" "http://xxxxx%%40xxxxxxxx.dk:mitpassword@geo.os2geo.dk/api/export/[database ID]" OGRGeoJSON -t_srs "EPSG:25832" -nln point_test_os2geo
+
