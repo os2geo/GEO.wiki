@@ -51,7 +51,7 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 14.	Udvid den blå bjælke, hvori der står string
 15.	Vælg Object som type
 16.	Skift additionalProperties til Ja (står default som skema)
-17.	Under dette object findes endnu en grå bjælke med properties (patternProperties).
+17.	Under dette object findes også en grå bjælke med properties.
 18.	Klik på det lille plus ud for properties i den grå bjælke.
 19.	Der fremkommer nu en gul bjælke der har et langt id
 20.	Klik på dette id og erstat det med en sigende tekst fx Billed1
