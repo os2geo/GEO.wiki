@@ -313,7 +313,20 @@ Hvis ikke alle typer i et felt skal kategoriseres, skal der indsættes følgende
     * Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
     * Start ved opstart - Boksen med valgmulighederne 'Brug geometri' eller 'Placer punkt' vises ved opstarten.
     * Vis kvittering - giver mulighed for at skrive en afslutende bemærkning ala 'Tak for din indberetning' og valgmulighederne 'Tilbage til menu' og 'Ny indberetning' vises.
-* Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt)
+* Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt, men i stedet kan rettes direkte i teksten: indsæt "visible": true, så koden ser således ud:   '"widgets": [
+    {
+      "name": "Søg adresse",
+      "options": "kommunekode=0217",
+      "zoom": 16,
+      "id": "adressesøgning"
+    },
+    {
+      "name": "Vis Kortlag",
+      "id": "kortkontrol",
+      "visible": true
+    }
+  ],
+)'
 * Offlinemap: hvis løsningen skal kunne anvendes offline
 * Matrikelsøgning: er endnu ikke udviklet
 * Opgaver
