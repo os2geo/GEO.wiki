@@ -316,19 +316,19 @@ Hvis ikke alle typer i et felt skal kategoriseres, skal der indsættes følgende
 * Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt, men i stedet kan rettes direkte i teksten: indsæt "visible": true, så koden ser således ud:
 
 >"widgets": [ <br>
->    {
->      "name": "Søg adresse",
->      "options": "kommunekode=0100",
->      "zoom": 16,
->      "id": "adressesøgning"
->    },
->    {
->      "name": "Vis Kortlag",
->      "id": "kortkontrol",
->      "visible": true
->    }
->  ],
->)
+>    {<br>
+>      "name": "Søg adresse",<br>
+>      "options": "kommunekode=0100",<br>
+>      "zoom": 16,<br>
+>      "id": "adressesøgning"<br>
+>    },<br>
+>    {<br>
+>      "name": "Vis Kortlag",<br>
+>      "id": "kortkontrol",<br>
+>      "visible": true<br>
+>    }<br>
+>  ],<br>
+>)<br>
 
 * Offlinemap: hvis løsningen skal kunne anvendes offline
 * Matrikelsøgning: er endnu ikke udviklet
