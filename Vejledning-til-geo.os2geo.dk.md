@@ -329,6 +329,7 @@ Hvis ikke alle typer i et felt skal kategoriseres, skal der indsættes følgende
 >    }
 >  ],
 >)
+
 * Offlinemap: hvis løsningen skal kunne anvendes offline
 * Matrikelsøgning: er endnu ikke udviklet
 * Opgaver
