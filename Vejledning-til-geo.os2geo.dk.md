@@ -315,7 +315,7 @@ Hvis ikke alle typer i et felt skal kategoriseres, skal der indsættes følgende
     * Vis kvittering - giver mulighed for at skrive en afslutende bemærkning ala 'Tak for din indberetning' og valgmulighederne 'Tilbage til menu' og 'Ny indberetning' vises.
 * Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt, men i stedet kan rettes direkte i teksten: indsæt "visible": true, så koden ser således ud:
 
->"widgets": [
+>"widgets": [ <br>
 >    {
 >      "name": "Søg adresse",
 >      "options": "kommunekode=0100",
