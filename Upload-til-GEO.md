@@ -1,3 +1,6 @@
+_**OBS!** Jeg har oprettet denne side med nogle eksempler og noter omkring upload af data til GEO. Jeg har haft noterne liggende i forskellige mails. De er IKKE prøvet af hos mig selv og jeg kan derfor ikke garantere rigtigheden, men det er da et udgangpunkt._
+
+# Upload til GEO vha. curl
 Der skal bruges curl til følgende. Dette installeres først. curl er blot en ud af mange muligheder for at sende et POST request.
 
 Kommando til opdatering af geojson overlay ved brug af curl:
