@@ -1,4 +1,4 @@
-# Download til fra en geo.os2geo.dk database til PostGIS
+## Download til fra en geo.os2geo.dk database til PostGIS
 Eksempel: hvis database navnet er db-ac3d5b62ebb8d7ce847c60971109cd56
 
 ```CMD
@@ -7,17 +7,17 @@ ogr2ogr -f PostgreSQL PG:"dbname=kort host=localhost" http://rune%40addin.dk:123
 se i øvrigt ogr2ogr dokumentation
 http://www.gdal.org/drv_pg.html
 
-# Download til fra en geo.os2geo.dk database til MSSQL
+## Download til fra en geo.os2geo.dk database til MSSQL
 Eksempel: hvis database navnet er db-ac3d5b62ebb8d7ce847c60971109cd56
 
 ```CMD
 ogr2ogr -f MSSQLSpatial "MSSQL:server=.\SQLEXPRESS;database=gis;trusted_connection=yes" http://rune%40addin.dk:1234@geo.os2geo.dk/api/export/db-ac3d5b62ebb8d7ce847c60971109cd56 -nln db-ac3d5b62ebb8d7ce847c60971109cd56
 ```
 
-# Hent data direkte ind i QGIS
+## Hent data direkte ind i QGIS
 Du kan hente eller vise data fra GEO.os2geo.dk som GeoJSON fra QGIS
 
-## Dan det rigtige link:
+### Dan det rigtige link:
 1. Log ind din organisation på geo.os2geo.dk
 1. Vælg den database du ønsker at få vist i QGIS
 1. Tryk på den knap der hedder GeoJSON, dermed åbnes en ny fane i browseren
@@ -28,7 +28,7 @@ Husk at @ i mailadressen skal erstattes med %40 (hvis i en bat fil, så skal der
 ### Indlæs i QGIS
 * Ovenstående link indsættes i QGIS under Add vector layer -> Protocol
 
-### Eksempel på bat-fil til indlæsning i MSSQL server vha. ogr2ogr
+## Eksempel på bat-fil til indlæsning i MSSQL server vha. ogr2ogr
 Tilret følgende, indsæt i en simpel tekst fil og gem den med efternavnet .bat
 
 ```CMD
