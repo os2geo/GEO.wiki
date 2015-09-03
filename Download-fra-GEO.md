@@ -10,7 +10,9 @@ http://www.gdal.org/drv_pg.html
 ###Download til fra en geo.os2geo.dk database til MSSQL
 Eksempel: hvis database navnet er db-ac3d5b62ebb8d7ce847c60971109cd56
 
+```CMD
 ogr2ogr -f MSSQLSpatial "MSSQL:server=.\SQLEXPRESS;database=gis;trusted_connection=yes" http://rune%40addin.dk:1234@geo.os2geo.dk/api/export/db-ac3d5b62ebb8d7ce847c60971109cd56 -nln db-ac3d5b62ebb8d7ce847c60971109cd56
+```
 
 ###Hent data direkte ind i QGIS
 Du kan hente eller vise data fra GEO.os2geo.dk som GeoJSON fra QGIS
