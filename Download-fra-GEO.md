@@ -4,6 +4,8 @@ Eksempel: hvis database navnet er db-ac3d5b62ebb8d7ce847c60971109cd56
 ```CMD
 ogr2ogr -f PostgreSQL PG:"dbname=kort host=localhost" http://rune%40addin.dk:1234@geo.os2geo.dk/api/export/db-ac3d5b62ebb8d7ce847c60971109cd56 -nln db-ac3d5b62ebb8d7ce847c60971109cd56
 ```
+husk også lige –t_srs "EPSG:25832"  hvis det skal transformeres til det ”normale” koordinatsystem.
+
 se i øvrigt ogr2ogr dokumentation
 http://www.gdal.org/drv_pg.html
 
