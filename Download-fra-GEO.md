@@ -7,9 +7,10 @@ se i øvrigt ogr2ogr dokumentation
 http://www.gdal.org/drv_pg.html
 
 
+###Hent data direkte ind i QGIS
 Du kan hente eller vise data fra GEO.os2geo.dk som GeoJSON fra QGIS
 
-### Dan det rigtige link:
+## Dan det rigtige link:
 1. Log ind din organisation på geo.os2geo.dk
 1. Vælg den database du ønsker at få vist i QGIS
 1. Tryk på den knap der hedder GeoJSON, dermed åbnes en ny fane i browseren
