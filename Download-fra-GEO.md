@@ -1,8 +1,8 @@
 ###Download til fra en geo.os2geo.dk database til PostGIS
 Eksempel: hvis database navnet er db-ac3d5b62ebb8d7ce847c60971109cd56
 
->ogr2ogr -f PostgreSQL PG:"dbname=kort host=localhost" http://rune%40addin.dk:1234@geo.os2geo.dk/api/export/db-ac3d5b62ebb8d7ce847c60971109cd56 -nln db-ac3d5b62ebb8d7ce847c60971109cd56
-
+```ogr2ogr -f PostgreSQL PG:"dbname=kort host=localhost" http://rune%40addin.dk:1234@geo.os2geo.dk/api/export/db-ac3d5b62ebb8d7ce847c60971109cd56 -nln db-ac3d5b62ebb8d7ce847c60971109cd56
+```
 se i øvrigt ogr2ogr dokumentation
 http://www.gdal.org/drv_pg.html
 
