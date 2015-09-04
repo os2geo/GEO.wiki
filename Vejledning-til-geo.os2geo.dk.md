@@ -383,6 +383,9 @@ Men man kan selv prøve ad:
 * slet den del, hvor der står _design/leaflet/index.html#
 * Ex: ```http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9<s>/_design/leaflet/index.html#</s>/2009e194560bd594f7f1e38166ba23e2```
 * generisk skal url indeholde: ```http://geo.os2geo.dk/couchdb/[app-database]/[opsætningsID]```
+* Herefter åbnes documentet
+* Kopier revisionsnummeret fra den gældende brugerflade og paste ind her.
+* Gem og Save document
 
 
 
