@@ -379,10 +379,9 @@ Hvis man gerne vil rulle en brugerflade tilbage til en tidligere version kan det
 
 Men man kan selv prøve ad:
 * Åbn minimap til den brugerflade, som du vil finde en tidligere revision af
-* kopier url
-* slet den del, hvor der står _design/leaflet/index.html#
-* Ex: ```http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9<s>/_design/leaflet/index.html#</s>/2009e194560bd594f7f1e38166ba23e2```
-* generisk skal url indeholde: ```http://geo.os2geo.dk/couchdb/[app-database]/[opsætningsID]```
+* kopier url fx http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/leaflet/index.html#/2009e194560bd594f7f1e38166ba23e2
+* kopier app-databaseID (starter med app-) og opsætningsID (sidste ID i url) og indsæt i følgende generiske link:
+```http://geo.os2geo.dk/couchdb/_utils/database.html?[app-database]/[opsætningsID]```
 * Herefter åbnes documentet
 * Kopier revisionsnummeret fra den gældende brugerflade og paste ind her.
 * Gem og Save document
