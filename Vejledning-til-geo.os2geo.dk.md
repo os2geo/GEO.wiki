@@ -374,6 +374,19 @@ Hvis man vil have vist thumbnailbillede i popup'en med link til større billede 
     `layer.bindPopup("<a target='_blank' href='/couchdb/[db-ID]/"+feature._id+"/billede1' ><img src='/couchdb/[db-  ID]/"+feature._id+"/tn_billede1'></a>");`
 `}`
 
+# Hent en gammel version
+Hvis man gerne vil rulle en brugerflade tilbage til en tidligere version kan det lade sig gøre, men kræver muligvis lidt "professionel" hjælp.
+
+Men man kan selv prøve ad:
+* Åbn minimap til den brugerflade, som du vil finde en tidligere revision af
+* kopier url
+* slet den del, hvor der står _design/leaflet/index.html#
+Ex: * fx http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9<SPAN STYLE="text-decoration:line-through">/_design/leaflet/index.html#</SPAN>/2009e194560bd594f7f1e38166ba23e2
+* generisk skal url indeholde: ´´´CMD
+http://geo.os2geo.dk/couchdb/[app-database]/[opsætningsID]´´´
+
+
+
 Version 2:
 Tilføjet link til pakker og link til videoer
 
