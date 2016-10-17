@@ -108,7 +108,7 @@ Schema’et kopieres ved at klikke på tekst og kopiere hele teksten. Denne teks
 
 ## Straks
 53.	Klik på ”Straks”, hvis der skal opsættes straksafgørelse. Som minimum, skal kommunegrænsen typisk oprettes. Det er ikke muligt at kopiere eller genbruge en straksafgørelse-opsætning. Denne skal laves for hvert emne.
-54.	Sæt flueben i Inside, hvis der må indberettes inden for polygonen og fjern fluebenet, hvis der ikke må indberettes inden for polygonen.
+54.	Sæt flueben i Inside, hvis der må indberettes inden for polygonen og fjern fluebenet, hvis der ikke må indberettes inden for polygonen. Polygonen uploades i GeoJSON format i EPSG:4326.
 55.	Beskrivelsesfeltet kan indeholde HTML. Feltet Link virker ikke, link skal skrives direkte i beskrivelsesfeltet som HTML kode.
 
 ## Emailtemplate
